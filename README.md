@@ -110,7 +110,7 @@ Latest verified output:
 ## AI Usage Log
 
 ### Runtime AI Inside Krikbuzz Live
-- **Provider:** Groq (`llama-3.1-8b-instant`) configured via `GROQ_API_KEY` (also supports Gemini `gemini-2.0-flash` via `GEMINI_API_KEY`), with a deterministic grounded fallback when keys are absent.
+- **Provider:** Groq (`qwen/qwen3.8-27b`) configured via `GROQ_API_KEY` (also supports Gemini `gemini-2.0-flash` via `GEMINI_API_KEY`), with a deterministic grounded fallback when keys are absent.
 - **Used for:**
   1. One-line live ball commentary (`generateBallCommentary`, async/non-blocking, single-ball JSON only).
   2. Grounded match Q&A (`askMatchAI`, `temperature: 0`, pre-computed stats JSON only, refuses unanswerable questions).
